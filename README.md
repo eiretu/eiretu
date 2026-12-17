@@ -7,28 +7,10 @@
 <h1 align="center">eiretu 「竹」</h1>
 
 <p align="center">
-  <code>┌─◈ ~/eiretu · 山水墨韵</code>
+  <a href="https://eiretu.xyz/">
+    <img src="./bamboo-card.svg" alt="Colored bamboo forest ASCII art in rain with profile colophon for eiretu" width="720" />
+  </a>
 </p>
-
-```text
-╔════════════════════════════════════════════════════════════════╗
-║  ~/eiretu                        cloud dragon · flaming pearl  ║
-╠════════════════════════════════════════════════════════════════╣
-║         ~      *            .·:·.                              ║
-║     _.~'~._           _.~'(  ◉  )'~._          ~    ·          ║
-║   <◈═════╗ `~._   _.~'     '·:·'     `~._                      ║
-║     ~`═══╝     `~'    ~         *        `~._       ~          ║
-║        ·    ~      _.~═════════════════~._   `~._              ║
-║               _.~'                       `~._   `~..           ║
-╠════════════════════════════════════════════════════════════════╣
-║  user        eiretu@caelestia                                  ║
-║  role        owner@syr                                         ║
-║  anime       DanMachi                                          ║
-║  wm / shell  Hyprland · caelestia-shell                        ║
-║  time        Asia/Shanghai (UTC+8)                             ║
-║  track       Stacks from All Sides · SKAI ISYOURGOD            ║
-╚════════════════════════════════════════════════════════════════╝
-```
 
 <p align="center">
   <code>┌─◈</code>

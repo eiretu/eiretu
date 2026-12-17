@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="396" viewBox="0 0 720 396" role="img" aria-label="eiretu colored bamboo forest ASCII art and profile colophon">
+  <style>
+    .mono {
+      font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 14px;
+    }
+    .art {
+      font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 15.5px;
+    }
+    .cjk {
+      font-family: 'Noto Serif SC', 'Songti SC', 'STSong', serif;
+    }
+  </style>
+
+  <!-- Outer inkstone woodblock card -->
+  <rect x="2" y="2" width="716" height="392" rx="8" fill="#14171c" stroke="#5e6878" stroke-width="1.5" />
+  <rect x="6" y="6" width="708" height="384" rx="5" fill="none" stroke="#daceb6" stroke-opacity="0.18" stroke-width="1" />
+
+  <!-- Antique gold corner fret brackets -->
+  <path d="M12 24V12H24M696 12H708V24M12 372V384H24M696 384H708V372" fill="none" stroke="#e0be76" stroke-width="1.5" />
+
+  <!-- Titlebar -->
+  <text x="26" y="34" class="mono" font-weight="600" xml:space="preserve"><tspan fill="#e0be76">┌─◈ </tspan><tspan fill="#f2efe8">~/eiretu</tspan><tspan fill="#b2b8c2"> · bamboo forest</tspan></text>
+  <text x="646" y="34" text-anchor="end" class="cjk" font-size="14" letter-spacing="3" fill="#e0be76" opacity="0.88">竹林烟雨</text>
+  <!-- Vermilion seal chop -->
+  <rect x="662" y="16" width="26" height="26" rx="2" fill="#b83227" />
+  <rect x="664.5" y="18.5" width="21" height="21" rx="1" fill="none" stroke="#f6efe4" stroke-width="1.2" />
+  <text x="675" y="34.5" text-anchor="middle" class="cjk" font-size="15" font-weight="700" fill="#f6efe4">竹</text>
+
+  <line x1="24" y1="50" x2="696" y2="50" stroke="#daceb6" stroke-opacity="0.22" stroke-width="1" />
+
+  <!-- Inner dark viewport for colored Bamboo Forest ASCII art -->
+  <rect x="24" y="62" width="672" height="206" rx="5" fill="#0d1118" stroke="#5e6878" stroke-opacity="0.6" stroke-width="1" />
+
+  <g class="art">
+    <text x="86" y="92" xml:space="preserve">  <tspan fill="#56bf78">┃</tspan><tspan fill="#78d483">╱</tspan>   <tspan fill="#7cc4f0">╲</tspan>   <tspan fill="#56bf78">┃</tspan><tspan fill="#78d483">╱</tspan>                  <tspan fill="#f0ce78">☽</tspan>         <tspan fill="#7cc4f0">╲</tspan>     <tspan fill="#78d483">╲</tspan><tspan fill="#56bf78">┃</tspan>       <tspan fill="#78d483">╲</tspan><tspan fill="#56bf78">┃</tspan>  </text>
+    <text x="86" y="114" xml:space="preserve">  <tspan fill="#56bf78">┣</tspan><tspan fill="#78d483">╱</tspan>    <tspan fill="#dce8f2">·</tspan>  <tspan fill="#56bf78">┃</tspan>        <tspan fill="#7cc4f0">┆</tspan>      <tspan fill="#dce8f2">·</tspan>         <tspan fill="#7cc4f0">╲</tspan>          <tspan fill="#56bf78">┃</tspan>        <tspan fill="#56bf78">┫</tspan>  </text>
+    <text x="86" y="136" xml:space="preserve">  <tspan fill="#56bf78">┃</tspan>   <tspan fill="#7cc4f0">┆</tspan>    <tspan fill="#56bf78">┣</tspan><tspan fill="#78d483">╱</tspan>    <tspan fill="#7cc4f0">╲</tspan>        <tspan fill="#7cc4f0">╲</tspan>             <tspan fill="#7cc4f0">┆</tspan>      <tspan fill="#78d483">╲</tspan><tspan fill="#56bf78">┫</tspan>        <tspan fill="#56bf78">┃</tspan>  </text>
+    <text x="86" y="158" xml:space="preserve">  <tspan fill="#56bf78">┃</tspan>     <tspan fill="#7cc4f0">╲</tspan>  <tspan fill="#56bf78">┃</tspan>       <tspan fill="#dce8f2">·</tspan>          <tspan fill="#dce8f2">·</tspan>     <tspan fill="#7cc4f0">┆</tspan>           <tspan fill="#56bf78">┃</tspan>       <tspan fill="#78d483">╲</tspan><tspan fill="#56bf78">┫</tspan>  </text>
+    <text x="86" y="180" xml:space="preserve">  <tspan fill="#56bf78">┣</tspan><tspan fill="#78d483">╱</tspan>   <tspan fill="#dce8f2">·</tspan>   <tspan fill="#56bf78">┣</tspan><tspan fill="#78d483">╱</tspan>          <tspan fill="#7cc4f0">┆</tspan>         <tspan fill="#7cc4f0">╲</tspan>             <tspan fill="#78d483">╲</tspan><tspan fill="#56bf78">┫</tspan>        <tspan fill="#56bf78">┃</tspan>  </text>
+    <text x="86" y="202" xml:space="preserve">  <tspan fill="#56bf78">┃</tspan>     <tspan fill="#7cc4f0">┆</tspan>  <tspan fill="#56bf78">┃</tspan>      <tspan fill="#7cc4f0">╲</tspan>          <tspan fill="#dce8f2">·</tspan>         <tspan fill="#dce8f2">·</tspan>        <tspan fill="#56bf78">┃</tspan>        <tspan fill="#56bf78">┃</tspan>  </text>
+    <text x="86" y="224" xml:space="preserve">  <tspan fill="#56bf78">┃</tspan>  <tspan fill="#dce8f2">◡</tspan>  <tspan fill="#7cc4f0">◠</tspan>  <tspan fill="#56bf78">┃</tspan>     <tspan fill="#7cc4f0">◡</tspan>           <tspan fill="#f59cb0">❀</tspan>     <tspan fill="#dce8f2">◠</tspan>      <tspan fill="#7cc4f0">◡</tspan>     <tspan fill="#56bf78">┃</tspan>       <tspan fill="#78d483">╲</tspan><tspan fill="#56bf78">┫</tspan>  </text>
+    <text x="86" y="246" xml:space="preserve"><tspan fill="#5da9e6">───∼∼∼∼∼───∼∼∼∼────∼∼∼∼∼────∼∼∼∼───∼∼∼∼∼────∼∼∼∼───∼∼∼∼∼────</tspan></text>
+  </g>
+
+  <!-- Colophon divider & metadata -->
+  <line x1="24" y1="286" x2="696" y2="286" stroke="#daceb6" stroke-opacity="0.22" stroke-width="1" />
+
+  <g class="mono">
+    <text x="32" y="314" xml:space="preserve"><tspan fill="#e0be76">user   </tspan><tspan fill="#f2efe8">eiretu@caelestia</tspan></text>
+    <text x="32" y="340" xml:space="preserve"><tspan fill="#e0be76">role   </tspan><tspan fill="#f2efe8">owner@syr</tspan></text>
+    <text x="32" y="366" xml:space="preserve"><tspan fill="#e0be76">anime  </tspan><tspan fill="#f2efe8">DanMachi</tspan></text>
+
+    <text x="364" y="314" xml:space="preserve"><tspan fill="#e0be76">wm     </tspan><tspan fill="#f2efe8">Hyprland · caelestia-shell</tspan></text>
+    <text x="364" y="340" xml:space="preserve"><tspan fill="#e0be76">time   </tspan><tspan fill="#f2efe8">Asia/Shanghai (UTC+8)</tspan></text>
+    <text x="364" y="366" xml:space="preserve"><tspan fill="#e0be76">track  </tspan><tspan fill="#6cc48c">Stacks from All Sides</tspan></text>
+  </g>
+</svg>
